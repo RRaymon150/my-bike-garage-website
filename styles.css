@@ -131,7 +131,7 @@ code {
 
 section {
   scroll-margin-top: calc(var(--header) + 1rem);
-  padding: clamp(3.5rem, 8vw, 6rem) 0;
+  padding: clamp(2.1rem, 4.8vw, 3.6rem) 0;
 }
 
 .band {
@@ -351,7 +351,7 @@ section {
 }
 
 .hero {
-  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-top: clamp(1.5rem, 3.6vw, 2.7rem);
   background:
     radial-gradient(900px 420px at 85% 0%, rgba(6, 78, 136, 0.1), transparent 60%),
     linear-gradient(180deg, #f3f7fb 0%, #ffffff 72%);
