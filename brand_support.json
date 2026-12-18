@@ -1,0 +1,5303 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 2,
+  "generatedAt": "2026-12-18",
+  "countries": [
+    "AT",
+    "BE",
+    "BG",
+    "CA",
+    "CH",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK",
+    "US"
+  ],
+  "manufacturers": [
+    {
+      "id": "bergamont",
+      "name": "Bergamont",
+      "aliases": [],
+      "dealerSupport": true,
+      "dealerSupportSource": "https://www.bergamont.com/global/en/company/contact",
+      "dealerSupportVerifiedOn": "2026-12-17",
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.bergamont.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.bergamont.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bergamont.com/global/en/company/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.bergamont.com/global/en/company/contact",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.bergamont.com/global/en/company/contact",
+            "de": "https://www.bergamont.com/global/de/company/contact"
+          }
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.bergamont.com/global/en/company/distributors",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.bergamont.com/global/en/company/distributors",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bergamont.com/it/it/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.bergamont.com/it/it/company/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bergamont.com/gb/en/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.bergamont.com/gb/en/company/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bergamont.com/ch/de/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CH"
+            ]
+          },
+          "source": "https://www.bergamont.com/ch/de/company/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bergamont.com/de/de/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.bergamont.com/de/de/company/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bergamont.com/fr/fr/support/help",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.bergamont.com/fr/fr/support/help",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.bergamont.com/it/it/support/warranty",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.bergamont.com/it/it/support/warranty",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.bergamont.com/global/en/dealers/locator",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.bergamont.com/global/en/dealers/locator",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "bianchi",
+      "name": "Bianchi",
+      "aliases": [],
+      "dealerSupport": true,
+      "dealerSupportSource": "https://bianchi.com/pages/rider-support",
+      "dealerSupportVerifiedOn": "2026-12-17",
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://bianchi.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://bianchi.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://bianchi.com/pages/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://bianchi.com/pages/contact",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://bianchi.com/pages/contact",
+            "it": "https://bianchi.com/it/pages/contact",
+            "fr": "https://bianchi.com/fr/pages/contact",
+            "es": "https://bianchi.com/es/pages/contact",
+            "de": "https://bianchi.com/de/pages/contact"
+          }
+        },
+        {
+          "type": "support",
+          "value": "https://bianchi.com/pages/rider-support",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://bianchi.com/pages/rider-support",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://bianchi.com/pages/rider-support",
+            "it": "https://bianchi.com/it/pages/rider-support",
+            "fr": "https://bianchi.com/fr/pages/rider-support"
+          }
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://bianchi.com/pages/find-a-dealer",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://bianchi.com/pages/find-a-dealer",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "email",
+          "value": "website@bianchi.com",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://bianchi.com/policies/contact-information",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "warranty",
+          "value": "https://bianchi.com/it/pages/condizioni-di-garanzia-a-vita",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://bianchi.com/it/pages/condizioni-di-garanzia-a-vita",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "bmc",
+      "name": "BMC",
+      "aliases": [
+        "BMC Switzerland"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://bmc-switzerland.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://bmc-switzerland.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://bmc-switzerland.com/pages/shop-finder",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://bmc-switzerland.com/pages/shop-finder",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://it.bmc-switzerland.com/it/pages/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://it.bmc-switzerland.com/it/pages/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://it.bmc-switzerland.com/it/pages/mechanical-support",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://it.bmc-switzerland.com/it/pages/mechanical-support",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "warranty",
+          "value": "https://it.bmc-switzerland.com/pages/warranty",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://it.bmc-switzerland.com/pages/warranty",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://ca.bmc-switzerland.com/pages/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://ca.bmc-switzerland.com/pages/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://us.bmc-switzerland.com/pages/mechanical-support",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://us.bmc-switzerland.com/pages/mechanical-support",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://de.bmc-switzerland.com/pages/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://de.bmc-switzerland.com/pages/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://us.bmc-switzerland.com/pages/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://us.bmc-switzerland.com/pages/contact-us",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://fr.bmc-switzerland.com/pages/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://fr.bmc-switzerland.com/pages/contact-us",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://fr.bmc-switzerland.com/pages/warranty",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://fr.bmc-switzerland.com/pages/warranty",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "email",
+          "value": "infousa@bmc-switzerland.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://us.bmc-switzerland.com/pages/impressum",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        }
+      ]
+    },
+    {
+      "id": "bottecchia",
+      "name": "Bottecchia",
+      "aliases": [],
+      "dealerSupport": true,
+      "dealerSupportSource": "https://www.bottecchia.com/en/pages/faq-assistenza-post-vendita",
+      "dealerSupportVerifiedOn": "2026-12-17",
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.bottecchia.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.bottecchia.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bottecchia.com/en/pages/faq-assistenza-post-vendita",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.bottecchia.com/en/pages/faq-assistenza-post-vendita",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bottecchia.com/pages/faq-assistenza-post-vendita",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.bottecchia.com/pages/faq-assistenza-post-vendita",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.bottecchia.com/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.bottecchia.com/pages/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.bottecchia.com/pages/faq-garanzia",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.bottecchia.com/pages/faq-garanzia",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.bottecchia.com/pages/rivenditori",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.bottecchia.com/pages/rivenditori",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "bulls",
+      "name": "BULLS",
+      "aliases": [
+        "Bulls Bikes"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.bulls-bikes.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.bulls-bikes.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bulls-bikes.com/it-en/service/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.bulls-bikes.com/it-en/service/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.bulls-bikes.com/gb-en/service/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.bulls-bikes.com/gb-en/service/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://bullsbikesusa.com/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://bullsbikesusa.com/pages/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "email",
+          "value": "contact@bullsbikesusa.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://bullsbikesusa.com/pages/contact",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "website",
+          "value": "https://www.bulls-bikes.com/it-en/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.bulls-bikes.com/it-en/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.bulls-bikes.com/it-en/service/warranty",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.bulls-bikes.com/it-en/service/warranty",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "cannondale",
+      "name": "Cannondale",
+      "aliases": [],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.cannondale.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cannondale.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cannondale.com/contact-us",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cannondale.com/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cannondale.com/it-it/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.cannondale.com/it-it/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.cannondale.com/en/find-a-dealer",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cannondale.com/en/find-a-dealer",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.cannondale.com/en/international-distributors",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cannondale.com/en/international-distributors",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cannondale.com/en-us/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.cannondale.com/en-us/contact-us",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cannondale.com/en-ca/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.cannondale.com/en-ca/contact-us",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cannondale.com/en-gb/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.cannondale.com/en-gb/contact-us",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cannondale.com/fr-fr/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.cannondale.com/fr-fr/contact-us",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cannondale.com/de-de/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.cannondale.com/de-de/contact-us",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://support.cannondale.com/hc/en-us/articles/51665920379027-How-can-I-contact-Cannondale",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://support.cannondale.com/hc/en-us/articles/51665920379027-How-can-I-contact-Cannondale",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "phone",
+          "value": "+18002453872",
+          "scope": {
+            "level": "regional",
+            "countries": [
+              "CA",
+              "US"
+            ]
+          },
+          "source": "https://support.cannondale.com/hc/en-150/articles/51665955829907-What-payment-methods-do-you-accept",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        }
+      ]
+    },
+    {
+      "id": "canyon",
+      "name": "Canyon",
+      "aliases": [],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.canyon.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.canyon.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.canyon.com/it-it/customer-service/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.canyon.com/it-it/customer-service/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.canyon.com/it-it/customer-service/contact/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.canyon.com/it-it/customer-service/contact/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.canyon.com/it-it/customer-service/riparazioni-ricambi-garanzia/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.canyon.com/it-it/customer-service/riparazioni-ricambi-garanzia/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "phone",
+          "value": "+39045515527",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.canyon.com/it-it/customer-service/contact/",
+          "verifiedOn": "2026-12-17",
+          "purpose": "customerService"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.canyon.com/en-us/contact/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.canyon.com/en-us/contact/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.canyon.com/en-ca/customer-service/contact/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.canyon.com/en-ca/customer-service/contact/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.canyon.com/en-gb/customer-service/contact/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.canyon.com/en-gb/customer-service/contact/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.canyon.com/de-de/customer-service/contact/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.canyon.com/de-de/customer-service/contact/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.canyon.com/fr-fr/customer-service/contact/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.canyon.com/fr-fr/customer-service/contact/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "fr": "https://www.canyon.com/fr-fr/customer-service/contact/",
+            "en": "https://www.canyon.com/en-fr/customer-service/contact/"
+          }
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.canyon.com/es-es/customer-service/contact/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "ES"
+            ]
+          },
+          "source": "https://www.canyon.com/es-es/customer-service/contact/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "phone",
+          "value": "+18332269661",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.canyon.com/en-us/contact/",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "support",
+          "value": "https://www.canyon.com/en-ca/customer-service/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.canyon.com/en-ca/customer-service/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.canyon.com/en-gb/customer-service/repair-spares-warranty/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.canyon.com/en-gb/customer-service/repair-spares-warranty/",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "cervelo",
+      "name": "Cervélo",
+      "aliases": [
+        "Cervelo"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.cervelo.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cervelo.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cervelo.com/it-it/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.cervelo.com/it-it/pages/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cervelo.com/en-US/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.cervelo.com/en-US/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.cervelo.com/it-eu/pages/distributors",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "it": "https://www.cervelo.com/it-eu/pages/distributors",
+            "fr": "https://www.cervelo.com/fr-fr/pages/distributors"
+          }
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cervelo.com/pages/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cervelo.com/pages/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "email",
+          "value": "info-cervelo@ponbikeperformance.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "AT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+4961314886301",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "AT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@ponbikeperformance.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "BE"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+4961314886301",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "BE"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@cyclo-shop.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CY"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+35722256566",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CY"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "office@ndistribution.cz",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CZ"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+420730155092",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CZ"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@egedesoe.dk",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DK"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+4563168000",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DK"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+3725151005",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "EE"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "verkkomyynti@larunpyora.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FI"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+35896823270",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FI"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info-cervelo@ponbikeperformance.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+33448202650",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info-cervelo@ponbikeperformance.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+4961314886301",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@dirtydog.hu",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "HU"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+36202200900",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "HU"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@ponbikeitalia.it",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+390458750051",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@feelfree.lv",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LV"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+37126438039",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LV"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@velloccino.lt",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+37052320990",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info-cervelo@ponbikeperformance.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LU"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+4961314886301",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LU"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@magricycles.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "MT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+35621414399",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "MT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@ponbikeperformance.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+4961314886301",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "post@speedproducts.no",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NO"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+4745400110",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NO"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "bok@powerbike.pl",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PL"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@bicimax.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+351244575195",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PT"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "office@extremeriders.ro",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "RO"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+40799799988",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "RO"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "office@ndistribution.cz",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SK"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+420730155092",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SK"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@egedesoe.dk",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SE"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+4563168000",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SE"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info@ponbikeperformance.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CH"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+4961314886301",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CH"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info-cervelo@ponbikeperformance.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+441423780088",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+38642531280",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SI"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "Iberia@ponbike.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "ES"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+80032132122",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "ES"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+18662378356",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+18662378356",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.cervelo.com/fr-fr/pages/distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "support",
+          "value": "https://www.cervelo.com/pages/faq",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cervelo.com/pages/faq",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.cervelo.com/pages/warranty",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cervelo.com/pages/warranty",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "colnago",
+      "name": "Colnago",
+      "aliases": [],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.colnago.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.colnago.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.colnago.com/en/contact-us",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.colnago.com/en/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "email",
+          "value": "customercare@colnago.com",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.colnago.com/en/contact-us",
+          "verifiedOn": "2026-12-17",
+          "purpose": "customerService"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.colnago.com/en/store-locator",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.colnago.com/en/store-locator",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.colnago.com/it-it/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.colnago.com/it-it/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.colnago.com/en-us/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.colnago.com/en-us/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.colnago.com/fr-fr/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.colnago.com/fr-fr/contact-us",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.colnago.com/it-it/colnago-warranty",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.colnago.com/it-it/colnago-warranty",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "commencal",
+      "name": "Commencal",
+      "aliases": [
+        "Commençal"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.commencal.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.commencal.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.commencal.com/it/contact.html",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.commencal.com/it/contact.html",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.commencal.com/fr/contact.html",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.commencal.com/fr/contact.html",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.commencal.com/uk/en/contact.html",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.commencal.com/uk/en/contact.html",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.commencal.com/us/en/contact.html",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.commencal.com/us/en/contact.html",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.commencal.com/us/en/find-us.html",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.commencal.com/us/en/find-us.html",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "email",
+          "value": "store.us@commencal.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.commencal.com/us/en/find-us.html",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+17207697232",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.commencal.com/us/en/find-us.html",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "store.ca@commencal.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.commencal.com/us/en/find-us.html",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+16043902225",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.commencal.com/us/en/find-us.html",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+12137522140",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.commencal.com/us/en/find-us.html",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "store@commencal.com",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.commencal.com/us/en/find-us.html",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+376737475",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.commencal.com/us/en/find-us.html",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        }
+      ]
+    },
+    {
+      "id": "cube",
+      "name": "Cube",
+      "aliases": [
+        "CUBE Bikes"
+      ],
+      "dealerSupport": true,
+      "dealerSupportSource": "https://www.cube.eu/support/help-faq",
+      "dealerSupportVerifiedOn": "2026-12-17",
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.cube.eu/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cube.eu/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.cube.eu/support/help-faq",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cube.eu/support/help-faq",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.cube.eu/dealer-search",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cube.eu/dealer-search",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cube.eu/it-it/support/customer-support/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.cube.eu/it-it/support/customer-support/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.cube.eu/uk-en/support/help-faq",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.cube.eu/uk-en/support/help-faq",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://www.cube.eu/at-en/support/help-faq",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "AT"
+            ]
+          },
+          "source": "https://www.cube.eu/at-en/support/help-faq",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.cube.eu/support/customer-support/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.cube.eu/support/customer-support/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://www.cube.eu/it-it/support/help-faq",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.cube.eu/it-it/support/help-faq",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "de-rosa",
+      "name": "De Rosa",
+      "aliases": [
+        "DeRosa"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://derosa.it/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://derosa.it/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://derosa.it/help-center/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://derosa.it/help-center/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://derosa.it/help-center/",
+            "it": "https://derosa.it/it/centro-assistenza/"
+          }
+        },
+        {
+          "type": "email",
+          "value": "help@derosa.it",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://derosa.it/help-center/",
+          "verifiedOn": "2026-12-17",
+          "purpose": "technicalSupport"
+        },
+        {
+          "type": "support",
+          "value": "https://derosa.it/it/centro-assistenza/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://derosa.it/it/centro-assistenza/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "warranty",
+          "value": "https://warranty.derosa.it/it.html",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://warranty.derosa.it/it.html",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://derosa.it/store-locator/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://derosa.it/store-locator/",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "factor",
+      "name": "Factor",
+      "aliases": [
+        "Factor Bikes"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://factorbikes.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://factorbikes.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://factorbikes.com/contact-us/?v=3a52f3c22ed6",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://factorbikes.com/contact-us/?v=3a52f3c22ed6",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://factorbikes.com/find-a-retailer",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://factorbikes.com/find-a-retailer",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://factorbikes.com/faqs",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://factorbikes.com/faqs",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "warranty",
+          "value": "https://factorbikes.com/warranty",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://factorbikes.com/warranty",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "aliases": [
+        "Ghost Bikes"
+      ],
+      "dealerSupport": true,
+      "dealerSupportSource": "https://ghost-bikes.com/en-int/pages/contact",
+      "dealerSupportVerifiedOn": "2026-12-17",
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://ghost-bikes.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://ghost-bikes.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://ghost-bikes.com/en-int/pages/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://ghost-bikes.com/en-int/pages/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "phone",
+          "value": "+49963292550",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://ghost-bikes.com/en-int/pages/contact",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "customerService",
+          "value": "https://ghost-bikes.com/it-it/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://ghost-bikes.com/it-it/pages/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://ghost-bikes.com/en-gb/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://ghost-bikes.com/en-gb/pages/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://ghost-bikes.com/it-it/pages/dealer-locator",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://ghost-bikes.com/it-it/pages/dealer-locator",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://ghost-bikes.com/en-gb/pages/dealer-locator",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://ghost-bikes.com/en-gb/pages/dealer-locator",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://ghost-bikes.com/en-fr/pages/dealer-locator",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://ghost-bikes.com/en-fr/pages/dealer-locator",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://ghost-bikes.com/de-de/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://ghost-bikes.com/de-de/pages/contact",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "de": "https://ghost-bikes.com/de-de/pages/contact",
+            "en": "https://ghost-bikes.com/en-de/pages/contact"
+          }
+        },
+        {
+          "type": "customerService",
+          "value": "https://ghost-bikes.com/fr-fr/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://ghost-bikes.com/fr-fr/pages/contact",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "aliases": [
+        "Giant Bicycles"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.giant-bicycles.com/global",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.giant-bicycles.com/global",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "website",
+          "value": "https://www.giant-bicycles.com/global/countryselect",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.giant-bicycles.com/global/countryselect",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/global/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.giant-bicycles.com/global/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/it/contatti",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/it/contatti",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/gb/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/gb/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/ie/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IE"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/ie/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/us/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/us/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/ca/customer-support",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/ca/customer-support",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/de/kontakt",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/de/kontakt",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/es/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "ES"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/es/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/no/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NO"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/no/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/be/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "BE"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/be/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/dk/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DK"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/dk/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/ch/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CH"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/ch/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/cz/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CZ"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/cz/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/pl/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PL"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/pl/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/fr/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/fr/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/se/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SE"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/se/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/pt/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PT"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/pt/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/hr/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "HR"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/hr/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/ro/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "RO"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/ro/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.giant-bicycles.com/gr/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GR"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/gr/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/global/about-us/office/bulgaria",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "BG"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/bulgaria",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/global/about-us/office/cyprus",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CY"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/cyprus",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/global/about-us/office/estonia",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "EE"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/estonia",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/global/about-us/office/lithuania",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LT"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/lithuania",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/global/about-us/office/malta",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "MT"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/malta",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/global/about-us/office/slovenia",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SI"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/slovenia",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/global/about-us/office/slovakia",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SK"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/slovakia",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/global/about-us/office/hungary",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "HU"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/hungary",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/global/about-us/office/netherlands",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/netherlands",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/fi/about-us/office/finland",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FI"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/fi/about-us/office/finland",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.giant-bicycles.com/gb/about-us/office/latvia",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LV"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/gb/about-us/office/latvia",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "email",
+          "value": "info@giant-italia.it",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/it/contatti",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "consumers@giant-bicycles.nl",
+          "scope": {
+            "level": "regional",
+            "countries": [
+              "BE",
+              "LU",
+              "NL"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/netherlands",
+          "verifiedOn": "2026-12-17",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+31850138261",
+          "scope": {
+            "level": "regional",
+            "countries": [
+              "BE",
+              "LU",
+              "NL"
+            ]
+          },
+          "source": "https://www.giant-bicycles.com/global/about-us/office/netherlands",
+          "verifiedOn": "2026-12-17",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+43524462223",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "AT"
+            ]
+          },
+          "source": "https://static.giant-bicycles.com/Manuals/Giant_Onlineversion_Italiano_1797237996.pdf#page=51",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        }
+      ]
+    },
+    {
+      "id": "haibike",
+      "name": "Haibike",
+      "aliases": [],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://haibike.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://haibike.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://haibike.com/en-int/pages/dealer-locator",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://haibike.com/en-int/pages/dealer-locator",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://haibike.com/it-it/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://haibike.com/it-it/pages/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://haibike.com/en-gb/pages/contact/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://haibike.com/en-gb/pages/contact/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://haibike.com/it-it/pages/dealer-locator",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://haibike.com/it-it/pages/dealer-locator",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://haibike.com/de-de/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://haibike.com/de-de/pages/contact",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "de": "https://haibike.com/de-de/pages/contact",
+            "en": "https://haibike.com/en-de/pages/contact"
+          }
+        },
+        {
+          "type": "customerService",
+          "value": "https://haibike.com/fr-fr/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://haibike.com/fr-fr/pages/contact",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "fr": "https://haibike.com/fr-fr/pages/contact",
+            "en": "https://haibike.com/en-fr/pages/contact"
+          }
+        },
+        {
+          "type": "support",
+          "value": "https://haibike.com/it-it/pages/faqs",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://haibike.com/it-it/pages/faqs",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "lapierre",
+      "name": "Lapierre",
+      "aliases": [],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://lapierrebikes.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://lapierrebikes.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://lapierrebikes.com/en-int/pages/dealer-locator",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://lapierrebikes.com/en-int/pages/dealer-locator",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://lapierrebikes.com/en-it/pages/service/default",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://lapierrebikes.com/en-it/pages/service/default",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "warranty",
+          "value": "https://lapierrebikes.com/en-it/pages/warranty",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://lapierrebikes.com/en-it/pages/warranty",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://lapierrebikes.com/en-gb/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://lapierrebikes.com/en-gb/pages/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://lapierrebikes.com/en-ch/pages/contact-form",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CH"
+            ]
+          },
+          "source": "https://lapierrebikes.com/en-ch/pages/contact-form",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://lapierrebikes.com/fr-fr/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://lapierrebikes.com/fr-fr/pages/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://lapierrebikes.com/fr-fr/pages/faqs",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://lapierrebikes.com/fr-fr/pages/faqs",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://lapierrebikes.com/it-it/pages/contact-form",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://lapierrebikes.com/it-it/pages/contact-form",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "merida",
+      "name": "Merida",
+      "aliases": [
+        "Merida Bikes"
+      ],
+      "dealerSupport": true,
+      "dealerSupportSource": "https://merida-cdn-2.m-c-g.net/merida-v2/media-raw/global/2021/service/instruction-manuals/merida-instruction-manual-bicycles-en-2021-04-21-web.pdf#page=52",
+      "dealerSupportVerifiedOn": "2026-12-17",
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.merida-bikes.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.meridauk.com/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://merida-bikes.fr/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://merida-bikes.fr/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://merida-bikes.fr/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://merida-bikes.fr/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://www.merida-bikes.com/it-it",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.merida-bikes.com/it-it",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.merida-bikes.com/it-it/p/contact-169.html",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.merida-bikes.com/it-it/p/contact-169.html",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.merida-bikes.com/it-it/p/service/garanzie-202.html",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.merida-bikes.com/it-it/p/service/garanzie-202.html",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "email",
+          "value": "info@meridaitaly.it",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.merida-bikes.com/it-it/p/contact-169.html",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "mondraker",
+      "name": "Mondraker",
+      "aliases": [],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://mondraker.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://mondraker.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://mondraker.com/it/it/support",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://mondraker.com/it/it/support",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://mondraker.com/hu/en/shops",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://mondraker.com/hu/en/shops",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://cdn.mondraker.com/us/en/support",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://cdn.mondraker.com/us/en/support",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://mondraker.com/it/it/warranty-conditions",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://mondraker.com/it/it/warranty-conditions",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://mondraker.com/it/it/shops",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://mondraker.com/it/it/shops",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "moustache",
+      "name": "Moustache",
+      "aliases": [
+        "Moustache Bikes"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://moustachebikes.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://moustachebikes.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://moustachebikes.com/en-IT/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://moustachebikes.com/en-IT/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://moustachebikes.com/en-IT/stores",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://moustachebikes.com/en-IT/stores",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://moustachebikes.com/en-IT/faq/who-should-i-contact-for-claims-or-repairs",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://moustachebikes.com/en-IT/faq/who-should-i-contact-for-claims-or-repairs",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://moustachebikes.com/en-NL/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://moustachebikes.com/en-NL/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://moustachebikes.com/en-CA/stores",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://moustachebikes.com/en-CA/stores",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://moustachebikes.com/en-PT/stores",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PT"
+            ]
+          },
+          "source": "https://moustachebikes.com/en-PT/stores",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://moustachebikes.com/en-CA/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://moustachebikes.com/en-CA/contact-us",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "distributor",
+          "value": "https://moustachebikes.com/it-IT/international-contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://moustachebikes.com/it-IT/international-contact",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "it": "https://moustachebikes.com/it-IT/international-contact",
+            "fr": "https://moustachebikes.com/fr-FR/international-contact"
+          }
+        },
+        {
+          "type": "warranty",
+          "value": "https://moustachebikes.com/it-IT/faq/quelles-sont-les-conditions-de-garantie-moustache",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://moustachebikes.com/it-IT/faq/quelles-sont-les-conditions-de-garantie-moustache",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "orbea",
+      "name": "Orbea",
+      "aliases": [],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.orbea.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.orbea.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.orbea.com/en-int/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.orbea.com/en-int/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.orbea.com/it-it/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.orbea.com/it-it/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.orbea.com/it-it/supporto",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.orbea.com/it-it/supporto",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.orbea.com/en-us/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.orbea.com/en-us/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.orbea.com/en-gb/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.orbea.com/en-gb/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.orbea.com/en-de/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.orbea.com/en-de/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.orbea.com/es-es/contacto",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "ES"
+            ]
+          },
+          "source": "https://www.orbea.com/es-es/contacto",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.orbea.com/fr-lu/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LU"
+            ]
+          },
+          "source": "https://www.orbea.com/fr-lu/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://www.orbea.com/en-us/support",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.orbea.com/en-us/support",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://www.orbea.com/en-gb/support",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.orbea.com/en-gb/support",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://www.orbea.com/es-es/soporte/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "ES"
+            ]
+          },
+          "source": "https://www.orbea.com/es-es/soporte/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "phone",
+          "value": "+15013994605",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.orbea.com/en-us/contact",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+18882474002",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.orbea.com/en-us/contact",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.orbea.com/it-it/p/garanzia-legale",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.orbea.com/it-it/p/garanzia-legale",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.orbea.com/it-it/supporto/distributori",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.orbea.com/it-it/supporto/distributori",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "phone",
+          "value": "+34943171950",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.orbea.com/it-it/contact",
+          "verifiedOn": "2026-12-18",
+          "purpose": "general"
+        }
+      ]
+    },
+    {
+      "id": "pinarello",
+      "name": "Pinarello",
+      "aliases": [],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://pinarello.com/global/en",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://pinarello.com/global/en",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://pinarello.com/europe/it/contact-form",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://pinarello.com/europe/it/contact-form",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://pinarello.com/europe/it/faqs",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://pinarello.com/europe/it/faqs",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://pinarello.com/usa/en/faqs",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://pinarello.com/usa/en/faqs",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://pinarello.com/uk/en/contact-form",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://pinarello.com/uk/en/contact-form",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://pinarello.com/usa/en",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://pinarello.com/usa/en",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://pinarello.com/europe/it/lifetime-warranty",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://pinarello.com/europe/it/lifetime-warranty",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://pinarello.com/europe/it/store-locator",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://pinarello.com/europe/it/store-locator",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "radon",
+      "name": "Radon",
+      "aliases": [
+        "Radon Bikes"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.radon-bikes.de/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.radon-bikes.de/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.radon-bikes.de/en/service/supportfaq/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.radon-bikes.de/en/service/supportfaq/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.radon-bikes.de/en/service/kontakt/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.radon-bikes.de/en/service/kontakt/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.radon-bikes.de/en/service/kontakt/",
+            "de": "https://www.radon-bikes.de/service/kontakt/"
+          }
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.radon-bikes.de/en/service/supportfaq/how-are-any-complaints-handled/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.radon-bikes.de/en/service/supportfaq/how-are-any-complaints-handled/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.radon-bikes.de/en/service/service-partner/?currency=eur",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.radon-bikes.de/en/service/service-partner/?currency=eur",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "raymon",
+      "name": "Raymon",
+      "aliases": [
+        "R Raymon",
+        "R-Raymon",
+        "RRaymon",
+        "Raymon Bicycles"
+      ],
+      "dealerSupport": true,
+      "dealerSupportSource": "https://www.raymon-bicycles.com/en/service/faq/",
+      "dealerSupportVerifiedOn": "2026-12-17",
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.raymon-bicycles.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.raymon-bicycles.com/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.raymon-bicycles.com/en/",
+            "it": "https://www.raymon-bicycles.com/it/",
+            "fr": "https://www.raymon-bicycles.com/fr/",
+            "de": "https://www.raymon-bicycles.com/de/"
+          }
+        },
+        {
+          "type": "support",
+          "value": "https://www.raymon-bicycles.com/en/service/faq/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.raymon-bicycles.com/en/service/faq/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "fr": "https://www.raymon-bicycles.com/fr/service/faq/",
+            "it": "https://www.raymon-bicycles.com/it/service/faq/",
+            "de": "https://www.raymon-bicycles.com/de/service/faq/",
+            "en": "https://www.raymon-bicycles.com/en/service/faq/"
+          }
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.raymon-bicycles.com/en/company/contact/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.raymon-bicycles.com/en/company/contact/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "fr": "https://www.raymon-bicycles.com/fr/entreprise/contact/",
+            "it": "https://www.raymon-bicycles.com/it/azienda/contatti/",
+            "de": "https://www.raymon-bicycles.com/de/unternehmen/kontakt/",
+            "en": "https://www.raymon-bicycles.com/en/company/contact/"
+          }
+        },
+        {
+          "type": "email",
+          "value": "info@raymon-bicycles.com",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.raymon-bicycles.com/en/company/contact/",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.raymon-bicycles.com/en/service/raymon-care/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.raymon-bicycles.com/en/service/raymon-care/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "fr": "https://www.raymon-bicycles.com/fr/service/raymon-care/",
+            "it": "https://www.raymon-bicycles.com/it/service/raymon-care/",
+            "de": "https://www.raymon-bicycles.com/de/service/raymon-care/",
+            "en": "https://www.raymon-bicycles.com/en/service/raymon-care/"
+          }
+        },
+        {
+          "type": "email",
+          "value": "care@raymon-bicycles.com",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.raymon-bicycles.com/en/service/raymon-care/",
+          "verifiedOn": "2026-12-17",
+          "purpose": "warranty"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.raymon-bicycles.com/en/service/find-a-dealer/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.raymon-bicycles.com/en/service/find-a-dealer/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "fr": "https://www.raymon-bicycles.com/fr/service/trouver-un-revendeur/",
+            "it": "https://www.raymon-bicycles.com/it/service/trova-un-rivenditore/",
+            "de": "https://www.raymon-bicycles.com/de/service/haendler-finden/",
+            "en": "https://www.raymon-bicycles.com/en/service/find-a-dealer/"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "aliases": [
+        "Rose Bikes"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.rosebikes.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.rosebikes.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.rosebikes.com/en/support/service-centres",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.rosebikes.com/en/support/service-centres",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.rosebikes.com/en/support/consultation",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.rosebikes.com/en/support/consultation",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.rosebikes.it/it/support",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.rosebikes.it/it/support",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.rosebikes.com/en/support/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.rosebikes.com/en/support/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "phone",
+          "value": "+492871275555",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.rosebikes.com/en/legal-notice",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.rosebikes.it/it/support/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.rosebikes.it/it/support/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.rosebikes.it/support/service",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.rosebikes.it/support/service",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "santa-cruz",
+      "name": "Santa Cruz",
+      "aliases": [
+        "Santa Cruz Bicycles",
+        "SantaCruz"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.santacruzbicycles.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.santacruzbicycles.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.santacruzbicycles.com/pages/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.santacruzbicycles.com/pages/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.santacruzbicycles.com/pages/dealers",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.santacruzbicycles.com/pages/dealers",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.santacruzbicycles.com/en-it/pages/dealers",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.santacruzbicycles.com/en-it/pages/dealers",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.santacruzbicycles.com/it-gb/pages/warranty",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.santacruzbicycles.com/it-gb/pages/warranty",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.santacruzbicycles.com/en-nl/pages/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://www.santacruzbicycles.com/en-nl/pages/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "support",
+          "value": "https://ridersupport.santacruzbicycles.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://ridersupport.santacruzbicycles.com/",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "scott",
+      "name": "Scott",
+      "aliases": [
+        "Scott Sports"
+      ],
+      "dealerSupport": true,
+      "dealerSupportSource": "https://www.scott-sports.com/global/en/company/contact",
+      "dealerSupportVerifiedOn": "2026-12-17",
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.scott-sports.com/global/en/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.scott-sports.com/global/en/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.scott-sports.com/global/en/company/contact",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.scott-sports.com/global/en/company/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://help.scott-sports.com/hc/en-gb/articles/115000731929-How-can-I-find-a-SCOTT-dealer-worldwide",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://help.scott-sports.com/hc/en-gb/articles/115000731929-How-can-I-find-a-SCOTT-dealer-worldwide",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.scott-sports.com/it/it/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.scott-sports.com/it/it/company/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.scott-sports.com/us/en/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.scott-sports.com/us/en/company/contact",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.scott-sports.com/gb/en/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.scott-sports.com/gb/en/company/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.scott-sports.com/se/en/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SE"
+            ]
+          },
+          "source": "https://www.scott-sports.com/se/en/company/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.scott-sports.com/be/en/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "BE"
+            ]
+          },
+          "source": "https://www.scott-sports.com/be/en/company/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.scott-sports.com/nl/en/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://www.scott-sports.com/nl/en/company/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.scott-sports.com/fr/fr/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.scott-sports.com/fr/fr/company/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.scott-sports.com/de/de/company/contact",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.scott-sports.com/de/de/company/contact",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "phone",
+          "value": "+441670339933",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://help.scott-sports.com/hc/en-gb/articles/115002324189-Customer-service",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+4618562840",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SE"
+            ]
+          },
+          "source": "https://help.scott-sports.com/hc/en-gb/articles/115002324189-Customer-service",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+3227559320",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "BE"
+            ]
+          },
+          "source": "https://help.scott-sports.com/hc/en-gb/articles/115002324189-Customer-service",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+31183788137",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://help.scott-sports.com/hc/en-gb/articles/115002324189-Customer-service",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+18002925874",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://help.scott-sports.com/hc/en-us/articles/115002324189-Customer-Service",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+39035756154",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.scott-sports.com/it/it/company/contact",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+33456410120",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://help.scott-sports.com/hc/fr/articles/115002324189-Service-client",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        }
+      ]
+    },
+    {
+      "id": "specialized",
+      "name": "Specialized",
+      "aliases": [],
+      "dealerSupport": true,
+      "dealerSupportSource": "https://www.specialized.com/it/it/international-subsidiaries-and-distributors",
+      "dealerSupportVerifiedOn": "2026-12-17",
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.specialized.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.specialized.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "distributor",
+          "value": "https://www.specialized.com/it/it/international-subsidiaries-and-distributors",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.specialized.com/it/it/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "it": "https://www.specialized.com/it/it/international-subsidiaries-and-distributors",
+            "en": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors"
+          }
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/us/en/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.specialized.com/us/en/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/es/es/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "ES"
+            ]
+          },
+          "source": "https://www.specialized.com/es/es/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/cz/cs/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CZ"
+            ]
+          },
+          "source": "https://www.specialized.com/cz/cs/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/nl/nl/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://www.specialized.com/nl/nl/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/fr/fr/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.specialized.com/fr/fr/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/de/de/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.specialized.com/de/de/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/ie/en/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IE"
+            ]
+          },
+          "source": "https://www.specialized.com/ie/en/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/it/it/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.specialized.com/it/it/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/pl/pl/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PL"
+            ]
+          },
+          "source": "https://www.specialized.com/pl/pl/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/pt/pt/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PT"
+            ]
+          },
+          "source": "https://www.specialized.com/pt/pt/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/gb/en/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.specialized.com/ch/en/contact-us",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CH"
+            ]
+          },
+          "source": "https://www.specialized.com/ch/en/contact-us",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.specialized.com/it/it/store-finder",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.specialized.com/it/it/store-finder",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.specialized.com/it/it/warranty",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.specialized.com/it/it/warranty",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "phone",
+          "value": "+302104113654",
+          "scope": {
+            "level": "regional",
+            "countries": [
+              "CY",
+              "GR",
+              "MT"
+            ]
+          },
+          "source": "https://www.specialized.com/it/it/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+3623446520",
+          "scope": {
+            "level": "regional",
+            "countries": [
+              "HU",
+              "RO"
+            ]
+          },
+          "source": "https://www.specialized.com/it/it/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "info.canada@specialized.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.specialized.com/it/it/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+18004658887",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.specialized.com/it/it/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+14087796229",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+34916637125",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "ES"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+420323627970",
+          "scope": {
+            "level": "regional",
+            "countries": [
+              "CZ",
+              "SK"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+31881974000",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+33800919921",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+39024814495",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+48223101275",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PL"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+351210127523",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PT"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+443304609909",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+359899910950",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "BG"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "email",
+          "value": "ridercare-it@specialized.com",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.specialized.com/gb/en/international-subsidiaries-and-distributors",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+18778088154",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.specialized.com/ro/en/faq",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        }
+      ]
+    },
+    {
+      "id": "torpado",
+      "name": "Torpado",
+      "aliases": [],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.torpado.com/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.torpado.com/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.torpado.com/contattaci/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.torpado.com/contattaci/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "it": "https://www.torpado.com/contattaci/",
+            "en": "https://www.torpado.com/en/contacts/"
+          }
+        },
+        {
+          "type": "support",
+          "value": "https://www.torpado.com/faq/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.torpado.com/faq/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "warranty",
+          "value": "https://www.torpado.com/registrazione-garanzia/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.torpado.com/registrazione-garanzia/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.aletebikes.com/store-locator-torpado/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.aletebikes.com/store-locator-torpado/",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "trek",
+      "name": "Trek",
+      "aliases": [
+        "Trek Bikes",
+        "Trek Bicycle"
+      ],
+      "contacts": [
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/us/en_US/regions/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/international/en_IN_TL/?clear=true"
+          }
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.trekbikes.com/it/it_IT/contactUs/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.trekbikes.com/it/it_IT/contactUs/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "phone",
+          "value": "+39035302502",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.trekbikes.com/it/it_IT/contactUs/",
+          "verifiedOn": "2026-12-17",
+          "purpose": "customerService"
+        },
+        {
+          "type": "dealerLocator",
+          "value": "https://www.trekbikes.com/it/it_IT/store-finder/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.trekbikes.com/it/it_IT/store-finder/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.trekbikes.com/us/en_US/contactUS/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/contactUS/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.trekbikes.com/ca/en_CA/customer_service/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.trekbikes.com/ca/en_CA/customer_service/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "support",
+          "value": "https://www.trekbikes.com/gb/en_GB/support/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.trekbikes.com/gb/en_GB/support/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.trekbikes.com/de/de_DE/contactUs/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.trekbikes.com/de/de_DE/contactUs/",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/ca/en_CA/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CA"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/ca/en_CA/?clear=true",
+            "fr": "https://www.trekbikes.com/ca/fr_CA/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/us/en_US/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "US"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/us/en_US/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/be/fr_BE/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "BE"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "fr": "https://www.trekbikes.com/be/fr_BE/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=bg",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "BG"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=bg"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/hr/en_HR/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "HR"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/hr/en_HR/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=cy",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CY"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=cy"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/dk/da_DK/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DK"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/de/de_DE/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "DE"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "de": "https://www.trekbikes.com/de/de_DE/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/es/es_ES/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "ES"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "es": "https://www.trekbikes.com/es/es_ES/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/lt/en_LT/?clear=true&country=ee",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "EE"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/lt/en_LT/?clear=true&country=ee"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/fr/fr_FR/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FR"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "fr": "https://www.trekbikes.com/fr/fr_FR/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=gr",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GR"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=gr"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=hu",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "HU"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=hu"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/ie/en_IE/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IE"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/ie/en_IE/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/it/it_IT/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "IT"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "it": "https://www.trekbikes.com/it/it_IT/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/lt/en_LT/?clear=true&country=lv",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LV"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/lt/en_LT/?clear=true&country=lv"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/lt/en_LT/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LT"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/lt/en_LT/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/lu/fr_LU/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "LU"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "fr": "https://www.trekbikes.com/lu/fr_LU/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/nl/nl_NL/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/no/no_NO/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NO"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/pl/pl_PL/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PL"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/pt/pt_PT/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "PT"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "pt": "https://www.trekbikes.com/pt/pt_PT/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=ro",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "RO"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/emea/en_EM_DS/?clear=true&country=ro"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/ch/de_CH/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CH"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "de": "https://www.trekbikes.com/ch/de_CH/?clear=true",
+            "fr": "https://www.trekbikes.com/ch/fr_CH/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/sk/sk_SK/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SK"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/si/sl_SI/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SI"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/fi/fi_FI/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "FI"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/se/sv_SE/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "SE"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/gb/en_GB/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.trekbikes.com/gb/en_GB/?clear=true"
+          }
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/cz/cs_CZ/?clear=true",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "CZ"
+            ]
+          },
+          "source": "https://www.trekbikes.com/us/en_US/regions/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "phone",
+          "value": "+441908360140",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "GB"
+            ]
+          },
+          "source": "https://media.trekbikes.com/image/upload/v1745507134/EU_D2C_ConsumerChoice_Road_QuickAssemblyGuide_EN_WEB.pdf#page=12",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+80087358735",
+          "scope": {
+            "level": "regional",
+            "countries": [
+              "AT",
+              "DE"
+            ]
+          },
+          "source": "https://media.trekbikes.com/image/upload/v1745507134/EU_D2C_ConsumerChoice_Road_QuickAssemblyGuide_EN_WEB.pdf#page=12",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "phone",
+          "value": "+31884500699",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "NL"
+            ]
+          },
+          "source": "https://media.trekbikes.com/image/upload/v1745507134/EU_D2C_ConsumerChoice_Road_QuickAssemblyGuide_EN_WEB.pdf#page=12",
+          "verifiedOn": "2026-12-18",
+          "purpose": "customerService"
+        },
+        {
+          "type": "website",
+          "value": "https://www.trekbikes.com/at/de_AT/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "AT"
+            ]
+          },
+          "source": "https://www.trekbikes.com/at/de_AT/",
+          "verifiedOn": "2026-12-18"
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.trekbikes.com/at/de_AT/contactUs/",
+          "scope": {
+            "level": "national",
+            "countries": [
+              "AT"
+            ]
+          },
+          "source": "https://www.trekbikes.com/at/de_AT/contactUs/",
+          "verifiedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "wilier-triestina",
+      "name": "Wilier Triestina",
+      "aliases": [
+        "Wilier"
+      ],
+      "contacts": [
+        {
+          "type": "dealerLocator",
+          "value": "https://www.wilier.com/en/store-locator",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.wilier.com/en/store-locator",
+          "verifiedOn": "2026-12-17"
+        },
+        {
+          "type": "email",
+          "value": "info@wilier.it",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.wilier.com/en/store-locator",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "phone",
+          "value": "+390424540442",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.wilier.com/en/store-locator",
+          "verifiedOn": "2026-12-17",
+          "purpose": "generalContact"
+        },
+        {
+          "type": "website",
+          "value": "https://www.wilier.com/en/",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.wilier.com/en/",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.wilier.com/en/",
+            "it": "https://www.wilier.com/it",
+            "de": "https://www.wilier.com/de/bikes",
+            "fr": "https://www.wilier.com/fr/velos",
+            "es": "https://www.wilier.com/es/bicicletas"
+          }
+        },
+        {
+          "type": "customerService",
+          "value": "https://www.wilier.com/en/company-info",
+          "scope": {
+            "level": "international",
+            "countries": []
+          },
+          "source": "https://www.wilier.com/en/company-info",
+          "verifiedOn": "2026-12-18",
+          "languages": {
+            "en": "https://www.wilier.com/en/company-info",
+            "it": "https://www.wilier.com/it/company-info",
+            "de": "https://www.wilier.com/de/company-info",
+            "es": "https://www.wilier.com/es/company-info"
+          }
+        }
+      ]
+    }
+  ]
+}
